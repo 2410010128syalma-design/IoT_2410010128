@@ -124,10 +124,9 @@ Video demonstrasi (maksimal 2 menit): _(isi nama file video di repositori atau l
 ```
 .
 ├── README.md
-├── Challenge-IoT-2410010128-Level1/   (sketch.ino, diagram.json, flow.json)
-├── Challenge-IoT-2410010128-Level2/   (sketch.ino, diagram.json, flow.json)
+├── Challenge-IoT-2410010128-Level1/   (sketch.ino, diagram.json, libraries.txt, flow.json)
+├── Challenge-IoT-2410010128-Level2/   (sketch.ino, diagram.json, libraries.txt, flow.json)
 ├── Challenge-IoT-2410010128-Level3/   (sketch.ino, diagram.json, libraries.txt, flow.json)
-├── screenshots/
 └── demonstrasi-challenge-2410010128.mp4
 ```
 
