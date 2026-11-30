@@ -115,7 +115,7 @@ Sistem menerapkan komunikasi dua arah (*uplink* data sensor/status dan *downlink
 
 ## 🎥 Video Demo
 
-Video demonstrasi (maksimal 2 menit): _(isi nama file video di repositori atau link Google Drive)_
+Video demonstrasi (maksimal 2 menit): (https://drive.google.com/file/d/1ei7tIl_Cn14QB7lXmaTp6ZLwaygy4CxB/view?usp=sharing)
 
 ---
 
