@@ -34,7 +34,7 @@ Level yang dikerjakan: **Level 1 (Dasar), Level 2 (Menengah), dan Level 3 (Lanju
 | Level | Link |
 |---|---|
 | Level 1 | https://wokwi.com/projects/482036643459070977 |
-| Level 2 | _(isi link project Wokwi Level 2)_ |
+| Level 2 | https://wokwi.com/projects/482066279723840513 |
 | Level 3 | https://wokwi.com/projects/482067162024064001 |
 
 ---
